@@ -1,4 +1,22 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/LXgyM5YE)
+## About This Repository
+
+This repository contains my completed solution to an assignment from **CSE3320 - Operating 
+Systems** at the University of Texas at Arlington, assigned by Professor Trevor Bakker.
+
+> **Note on commit history:** This project was originally submitted through GitHub Classroom. 
+> The classroom organization was taken down after the semester, so this is a re-upload of my 
+> completed work — the single commit reflects the re-upload, not the development process.
+
+## My Implementation
+
+The assignment required implementing a custom dynamic memory allocator in C, replicating 
+the behavior of the standard `malloc()` and `free()` functions. I implemented heap 
+management using `sbrk()`, a free-block linked list to track and reuse allocated memory, 
+and block splitting and coalescing logic to reduce fragmentation. This project gave me 
+hands-on understanding of how memory allocation works at the systems level — knowledge 
+that typically sits beneath the abstraction layer most programs rely on.
+
+---
 
 # malloc Assignment
 
